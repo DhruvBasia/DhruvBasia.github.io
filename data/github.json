@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T02:58:05.071Z",
+  "generatedAt": "2026-12-10T22:36:19.696Z",
   "profile": {
     "login": "DhruvBasia",
     "name": "Dhruv Basia",
@@ -22,8 +22,8 @@
     "Elysian_Website"
   ],
   "contributions": {
-    "total": 248,
-    "commits": 237,
+    "total": 250,
+    "commits": 239,
     "pullRequests": 0,
     "issues": 0,
     "reposCreated": 11,
@@ -2185,7 +2185,7 @@
         },
         {
           "date": "2026-11-13",
-          "count": 2,
+          "count": 4,
           "level": 1,
           "weekday": 5
         },
@@ -2366,19 +2366,19 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 1006081,
-      "pct": 41
+      "bytes": 1010421,
+      "pct": 41.1
     },
     {
       "name": "Python",
       "color": "#3572A5",
       "bytes": 592846,
-      "pct": 24.2
+      "pct": 24.1
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 432884,
+      "bytes": 435661,
       "pct": 17.7
     },
     {
@@ -2432,6 +2432,94 @@
   ],
   "repos": [
     {
+      "name": "stagecue-av-releases",
+      "description": "Windows installers for StageCue AV (auto-update feed). Source is private.",
+      "url": "https://github.com/DhruvBasia/stagecue-av-releases",
+      "homepage": null,
+      "stars": 0,
+      "forks": 0,
+      "archived": false,
+      "createdAt": "2026-10-23T17:43:57Z",
+      "pushedAt": "2026-12-10T20:32:49Z",
+      "commits": 2,
+      "language": null,
+      "languages": [],
+      "topics": []
+    },
+    {
+      "name": "stagecue-av",
+      "description": "Dual-screen media & cue controller for live events, with a crew phone remote that works over any network",
+      "url": "https://github.com/DhruvBasia/stagecue-av",
+      "homepage": null,
+      "stars": 0,
+      "forks": 0,
+      "archived": false,
+      "createdAt": "2026-10-19T06:22:07Z",
+      "pushedAt": "2026-12-10T20:32:27Z",
+      "commits": 17,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 1010421
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 21440
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 4111
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 756
+        },
+        {
+          "name": "Dockerfile",
+          "color": "#384d54",
+          "bytes": 182
+        }
+      ],
+      "topics": []
+    },
+    {
+      "name": "DhruvBasia.github.io",
+      "description": "Portfolio of Dhruv Basia: AI & Data Science",
+      "url": "https://github.com/DhruvBasia/DhruvBasia.github.io",
+      "homepage": "https://dhruvbasia.github.io",
+      "stars": 0,
+      "forks": 0,
+      "archived": false,
+      "createdAt": "2026-11-08T06:15:27Z",
+      "pushedAt": "2026-12-10T02:58:06Z",
+      "commits": 77,
+      "language": {
+        "name": "HTML",
+        "color": "#e34c26"
+      },
+      "languages": [
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 242845
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 6648
+        }
+      ],
+      "topics": []
+    },
+    {
       "name": "DhruvBasia",
       "description": "Personal GitHub profile README showcasing projects, skills, tech stack, and developer activity.",
       "url": "https://github.com/DhruvBasia/DhruvBasia",
@@ -2461,35 +2549,6 @@
           "name": "Shell",
           "color": "#89e051",
           "bytes": 535
-        }
-      ],
-      "topics": []
-    },
-    {
-      "name": "DhruvBasia.github.io",
-      "description": "Portfolio of Dhruv Basia: AI & Data Science",
-      "url": "https://github.com/DhruvBasia/DhruvBasia.github.io",
-      "homepage": "https://dhruvbasia.github.io",
-      "stars": 0,
-      "forks": 0,
-      "archived": false,
-      "createdAt": "2026-11-08T06:15:27Z",
-      "pushedAt": "2026-12-09T11:15:44Z",
-      "commits": 76,
-      "language": {
-        "name": "HTML",
-        "color": "#e34c26"
-      },
-      "languages": [
-        {
-          "name": "HTML",
-          "color": "#e34c26",
-          "bytes": 242845
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "bytes": 6648
         }
       ],
       "topics": []
@@ -2588,50 +2647,6 @@
       "topics": []
     },
     {
-      "name": "stagecue-av",
-      "description": "Dual-screen media & cue controller for live events, with a crew phone remote that works over any network",
-      "url": "https://github.com/DhruvBasia/stagecue-av",
-      "homepage": null,
-      "stars": 0,
-      "forks": 0,
-      "archived": false,
-      "createdAt": "2026-10-19T06:22:07Z",
-      "pushedAt": "2026-11-24T21:28:39Z",
-      "commits": 11,
-      "language": {
-        "name": "TypeScript",
-        "color": "#3178c6"
-      },
-      "languages": [
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "bytes": 1006081
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "bytes": 18663
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "bytes": 4111
-        },
-        {
-          "name": "HTML",
-          "color": "#e34c26",
-          "bytes": 756
-        },
-        {
-          "name": "Dockerfile",
-          "color": "#384d54",
-          "bytes": 182
-        }
-      ],
-      "topics": []
-    },
-    {
       "name": "internship-intelligence-platform",
       "description": "An AI-powered internship aggregator, fit evaluation engine, and application tracker built on Google Apps Script and Gemini AI.",
       "url": "https://github.com/DhruvBasia/internship-intelligence-platform",
@@ -2658,21 +2673,6 @@
           "bytes": 78978
         }
       ],
-      "topics": []
-    },
-    {
-      "name": "stagecue-av-releases",
-      "description": "Windows installers for StageCue AV (auto-update feed). Source is private.",
-      "url": "https://github.com/DhruvBasia/stagecue-av-releases",
-      "homepage": null,
-      "stars": 0,
-      "forks": 0,
-      "archived": false,
-      "createdAt": "2026-10-23T17:43:57Z",
-      "pushedAt": "2026-11-12T20:25:23Z",
-      "commits": 1,
-      "language": null,
-      "languages": [],
       "topics": []
     },
     {
